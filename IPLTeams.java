@@ -1,18 +1,29 @@
 public class IPLTeams {
+static String ChennaiSuperKings="CHENNAISUPER KING";
+static String MumbaiIndians="MUMBAIINDIANS";
+static String RoyalChallengersBangalore="ROYALCHALLENGERBANGLORE";
+static String KolkataKnightRiders="KOLKATANKNIGHTRIFERS";
+static String SunrisersHyderabad="SUNRISEHYDERBAD";
+static String DelhiCapitals="DELHICAPITALS";
+static String RajasthanRoyals="RAJASTANROYALS";
+static String PunjabKings="PANJABNKINGS";
+static String LucknowSuperGiants="LUCKNOWSUPERGIANS";
+static String GujaratTitans="CGUJARATIATANS";
+
+
     public static void main(String[] args) {
-        // Array of IPL team names
-        String[] teams = {
-            "Chennai Super Kings", "Mumbai Indians", "Royal Challengers Bangalore",
-            "Kolkata Knight Riders", "Sunrisers Hyderabad", "Delhi Capitals",
-            "Rajasthan Royals", "Punjab Kings", "Lucknow Super Giants", "Gujarat Titans"
-        };
+        String[] teams = {ChennaiSuperKings,MumbaiIndians,RoyalChallengersBangalore,KolkataKnightRiders,SunrisersHyderabad,DelhiCapitals,RajasthanRoyals, PunjabKings,LucknowSuperGiants,GujaratTitans};
 
-        // Print all team names in a single sentence
-        System.out.println("IPL Teams: " + teams[0] + ", " + teams[1] + ", " + teams[2] + ", " + teams[3] + ", " +
-                           teams[4] + ", " + teams[5] + ", " + teams[6] + ", " + teams[7] + ", " + teams[8] + ", " +
-                           teams[9]);
 
-        // Total teams
+            //"Chennai Super Kings", "Mumbai Indians", "Royal Challengers Bangalore",
+            //"Kolkata Knight Riders", "Sunrisers Hyderabad", "Delhi Capitals",
+            //"Rajasthan Royals", "Punjab Kings", "Lucknow Super Giants", "Gujarat Titans"
+        //};
+
         System.out.println("Total number of IPL teams: " + teams.length);
+
+        for (String team : teams) {
+            System.out.println(team);
+        }
     }
 }

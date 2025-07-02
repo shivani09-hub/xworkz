@@ -1,12 +1,20 @@
 public class ChatShop {
+
+static String PaniPuri="PANIPURI";
+static String SevPuri="SEVPURI";
+static String BelPuri="BHEL";
+static String RagdaPattice="RAGDAPATTICE";
+static String AlooTikkiChaat="TIKKICHAAT";
+static String PapdiChat="PAPDICHAAT";
+static String papdiSamosa="SAMOSACHAT";
+static String RajKachori="RAJ KACHORI";
+
+
+
+
+
     public static void main(String[] args) {
-        String[] chats = {
-            "Pani Puri", "Sev Puri", "Bhel Puri", "Dahi Puri", "Masala Puri",
-            "Ragda Pattice", "Aloo Tikki Chaat", "Papdi Chaat", "Samosa Chaat", "Raj Kachori",
-            "Dabeli", "Kachori Chaat", "Chole Chaat", "Moong Dal Chaat", "Fruit Chaat",
-            "Corn Chaat", "Cheese Pani Puri", "Tikki Chole", "Churmuri", "Bombay Sandwich Chaat",
-            "Chinese Bhel", "Dry Bhel", "Stuffed Puri", "Sprout Chaat", "Peanut Chaat"
-        };
+   String[] chats={PaniPuri,SevPuri,BelPuri,RagdaPattice,AlooTikkiChaat,PapdiChat,papdiSamosa,RajKachori};
 
         System.out.println("Total number of chaat items: " + chats.length);
 
