@@ -3,7 +3,10 @@ class SwiggyRunner {
         String foodName = "Masala Dosa";
      
 
-        int price = SwiggyMenu.getFoodPrice(foodName);
-        System.out.println("The price  for " + foodName + " is: " + price);
+        double price = SwiggyMenu.getFoodPrice(foodName);
+ System.out.println("The price  for 1 " + foodName + " is: " + price);
+int quantity=3;
+ double pricewithquantity= SwiggyMenu.getFoodPrice(foodName,quantity);
+        System.out.println("The price  for  " + foodName + "with quantity"+quantity+ " is: " + pricewithquantity);
     }
 }

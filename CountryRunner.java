@@ -1,6 +1,6 @@
 class CountryRunner {
     public static void main(String[] args) {
-        String countryName = "India";
+        String countryName = "Norway";
      
 
         int countryCode = Country.getCountryCodes(countryName);
