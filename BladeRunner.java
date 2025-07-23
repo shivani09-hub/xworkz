@@ -1,0 +1,353 @@
+class BladeRunner{
+
+public static void main(String args[]){
+
+Blade blade1=new Blade();
+blade1.material="stainless";
+blade1.length=30.5;
+blade1.width=5.2;
+blade1.type="knife blade";
+blade1.isSharp=true;
+blade1.weight=180.0;
+blade1.brand="victorinox";
+System.out.println("the blade material is" +blade1.material);
+System.out.println("the blade length is" +blade1.length);
+
+System.out.println("the blade width is" +blade1.width);
+
+System.out.println("the blade type is" +blade1.type);
+
+System.out.println("the blade sharp is" +blade1.isSharp);
+
+System.out.println("the blade weight is" +blade1.weight);
+
+System.out.println("the blade brand is" +blade1.brand);
+
+
+
+Blade blade2 = new Blade();
+        blade2.material = "plastic";
+        blade2.length = 15.0;
+        blade2.width = 3.0;
+        blade2.type = "toy blade";
+        blade2.isSharp = false;
+        blade2.weight = 50.0;
+        blade2.brand = "FunToys";
+        System.out.println("the blade material is " + blade2.material);
+        System.out.println("the blade length is " + blade2.length);
+        System.out.println("the blade width is " + blade2.width);
+        System.out.println("the blade type is " + blade2.type);
+        System.out.println("the blade sharp is " + blade2.isSharp);
+        System.out.println("the blade weight is " + blade2.weight);
+        System.out.println("the blade brand is " + blade2.brand);
+        System.out.println();
+
+        Blade blade3 = new Blade();
+        blade3.material = "carbon fiber";
+        blade3.length = 40.0;
+        blade3.width = 4.5;
+        blade3.type = "drone blade";
+        blade3.isSharp = false;
+        blade3.weight = 90.0;
+        blade3.brand = "DJI";
+        System.out.println("the blade material is " + blade3.material);
+        System.out.println("the blade length is " + blade3.length);
+        System.out.println("the blade width is " + blade3.width);
+        System.out.println("the blade type is " + blade3.type);
+        System.out.println("the blade sharp is " + blade3.isSharp);
+        System.out.println("the blade weight is " + blade3.weight);
+        System.out.println("the blade brand is " + blade3.brand);
+        System.out.println();
+
+        Blade blade4 = new Blade();
+        blade4.material = "titanium";
+        blade4.length = 35.0;
+        blade4.width = 4.2;
+        blade4.type = "surgical blade";
+        blade4.isSharp = true;
+        blade4.weight = 75.0;
+        blade4.brand = "MedTech";
+        System.out.println("the blade material is " + blade4.material);
+        System.out.println("the blade length is " + blade4.length);
+        System.out.println("the blade width is " + blade4.width);
+        System.out.println("the blade type is " + blade4.type);
+        System.out.println("the blade sharp is " + blade4.isSharp);
+        System.out.println("the blade weight is " + blade4.weight);
+        System.out.println("the blade brand is " + blade4.brand);
+        System.out.println();
+
+        Blade blade5 = new Blade();
+        blade5.material = "iron";
+        blade5.length = 50.0;
+        blade5.width = 6.0;
+        blade5.type = "fan blade";
+        blade5.isSharp = false;
+        blade5.weight = 300.0;
+        blade5.brand = "Havells";
+        System.out.println("the blade material is " + blade5.material);
+        System.out.println("the blade length is " + blade5.length);
+        System.out.println("the blade width is " + blade5.width);
+        System.out.println("the blade type is " + blade5.type);
+        System.out.println("the blade sharp is " + blade5.isSharp);
+        System.out.println("the blade weight is " + blade5.weight);
+        System.out.println("the blade brand is " + blade5.brand);
+        System.out.println();
+
+        // 6 to 20 blades (shortened format to save space - same structure)
+        Blade blade6 = new Blade();
+        blade6.material = "aluminum";
+        blade6.length = 45.0;
+        blade6.width = 5.0;
+        blade6.type = "ceiling fan blade";
+        blade6.isSharp = false;
+        blade6.weight = 260.0;
+        blade6.brand = "Crompton";
+        System.out.println("the blade material is " + blade6.material);
+        System.out.println("the blade length is " + blade6.length);
+        System.out.println("the blade width is " + blade6.width);
+        System.out.println("the blade type is " + blade6.type);
+        System.out.println("the blade sharp is " + blade6.isSharp);
+        System.out.println("the blade weight is " + blade6.weight);
+        System.out.println("the blade brand is " + blade6.brand);
+        System.out.println();
+
+        Blade blade7 = new Blade();
+        blade7.material = "steel";
+        blade7.length = 25.0;
+        blade7.width = 4.0;
+        blade7.type = "razor blade";
+        blade7.isSharp = true;
+        blade7.weight = 40.0;
+        blade7.brand = "Gillette";
+        System.out.println("the blade material is " + blade7.material);
+        System.out.println("the blade length is " + blade7.length);
+        System.out.println("the blade width is " + blade7.width);
+        System.out.println("the blade type is " + blade7.type);
+        System.out.println("the blade sharp is " + blade7.isSharp);
+        System.out.println("the blade weight is " + blade7.weight);
+        System.out.println("the blade brand is " + blade7.brand);
+        System.out.println();
+
+        Blade blade8 = new Blade();
+        blade8.material = "steel alloy";
+        blade8.length = 28.0;
+        blade8.width = 4.5;
+        blade8.type = "sword blade";
+        blade8.isSharp = true;
+        blade8.weight = 600.0;
+        blade8.brand = "Excalibur";
+        System.out.println("the blade material is " + blade8.material);
+        System.out.println("the blade length is " + blade8.length);
+        System.out.println("the blade width is " + blade8.width);
+        System.out.println("the blade type is " + blade8.type);
+        System.out.println("the blade sharp is " + blade8.isSharp);
+        System.out.println("the blade weight is " + blade8.weight);
+        System.out.println("the blade brand is " + blade8.brand);
+        System.out.println();
+
+        Blade blade9 = new Blade();
+        blade9.material = "plastic";
+        blade9.length = 20.0;
+        blade9.width = 3.5;
+        blade9.type = "toy sword";
+        blade9.isSharp = false;
+        blade9.weight = 70.0;
+        blade9.brand = "PlayZone";
+        System.out.println("the blade material is " + blade9.material);
+        System.out.println("the blade length is " + blade9.length);
+        System.out.println("the blade width is " + blade9.width);
+        System.out.println("the blade type is " + blade9.type);
+        System.out.println("the blade sharp is " + blade9.isSharp);
+        System.out.println("the blade weight is " + blade9.weight);
+        System.out.println("the blade brand is " + blade9.brand);
+        System.out.println();
+
+        Blade blade10 = new Blade();
+        blade10.material = "stainless steel";
+        blade10.length = 10.0;
+        blade10.width = 2.0;
+        blade10.type = "shaving blade";
+        blade10.isSharp = true;
+        blade10.weight = 15.0;
+        blade10.brand = "Philips";
+        System.out.println("the blade material is " +blade10.material);
+        System.out.println("the blade length is " + blade10.length);
+        System.out.println("the blade width is " + blade10.width);
+        System.out.println("the blade type is " + blade10.type);
+        System.out.println("the blade sharp is " + blade10.isSharp);
+        System.out.println("the blade weight is " + blade10.weight);
+        System.out.println("the blade brand is " + blade10.brand);
+        System.out.println();
+        Blade blade11 = new Blade();
+        blade11.material = "aluminum";
+        blade11.length = 29.5;
+        blade11.width = 4.1;
+        blade11.type = "industrial blade";
+        blade11.isSharp = false;
+        blade11.weight = 320.0;
+        blade11.brand = "Bosch";
+        System.out.println("the blade material is " + blade11.material);
+        System.out.println("the blade length is " + blade11.length);
+        System.out.println("the blade width is " + blade11.width);
+        System.out.println("the blade type is " + blade11.type);
+        System.out.println("the blade sharp is " + blade11.isSharp);
+        System.out.println("the blade weight is " + blade11.weight);
+        System.out.println("the blade brand is " + blade11.brand);
+        System.out.println();
+
+        Blade blade12 = new Blade();
+        blade12.material = "carbon steel";
+        blade12.length = 38.0;
+        blade12.width = 3.9;
+        blade12.type = "cutter blade";
+        blade12.isSharp = true;
+        blade12.weight = 110.0;
+        blade12.brand = "Stanley";
+        System.out.println("the blade material is " + blade12.material);
+        System.out.println("the blade length is " + blade12.length);
+        System.out.println("the blade width is " + blade12.width);
+        System.out.println("the blade type is " + blade12.type);
+        System.out.println("the blade sharp is " + blade12.isSharp);
+        System.out.println("the blade weight is " + blade12.weight);
+        System.out.println("the blade brand is " + blade12.brand);
+        System.out.println();
+
+        Blade blade13 = new Blade();
+        blade13.material = "plastic";
+        blade13.length = 32.0;
+        blade13.width = 5.0;
+        blade13.type = "fan toy blade";
+        blade13.isSharp = false;
+        blade13.weight = 60.0;
+        blade13.brand = "Kiddo";
+        System.out.println("the blade material is " + blade13.material);
+        System.out.println("the blade length is " + blade13.length);
+        System.out.println("the blade width is " + blade13.width);
+        System.out.println("the blade type is " + blade13.type);
+        System.out.println("the blade sharp is " + blade13.isSharp);
+        System.out.println("the blade weight is " + blade13.weight);
+        System.out.println("the blade brand is " + blade13.brand);
+        System.out.println();
+
+        Blade blade14 = new Blade();
+        blade14.material = "steel";
+        blade14.length = 27.5;
+        blade14.width = 3.5;
+        blade14.type = "trimmer blade";
+        blade14.isSharp = true;
+        blade14.weight = 95.0;
+        blade14.brand = "Nova";
+        System.out.println("the blade material is " + blade14.material);
+        System.out.println("the blade length is " + blade14.length);
+        System.out.println("the blade width is " + blade14.width);
+        System.out.println("the blade type is " + blade14.type);
+        System.out.println("the blade sharp is " + blade14.isSharp);
+        System.out.println("the blade weight is " + blade14.weight);
+        System.out.println("the blade brand is " + blade14.brand);
+        System.out.println();
+
+        Blade blade15 = new Blade();
+        blade15.material = "iron";
+        blade15.length = 42.0;
+        blade15.width = 4.7;
+        blade15.type = "windmill blade";
+        blade15.isSharp = false;
+        blade15.weight = 720.0;
+        blade15.brand = "WindTech";
+        System.out.println("the blade material is " + blade15.material);
+        System.out.println("the blade length is " + blade15.length);
+        System.out.println("the blade width is " + blade15.width);
+        System.out.println("the blade type is " + blade15.type);
+        System.out.println("the blade sharp is " + blade15.isSharp);
+        System.out.println("the blade weight is " + blade15.weight);
+        System.out.println("the blade brand is " + blade15.brand);
+        System.out.println();
+
+        Blade blade16 = new Blade();
+        blade16.material = "metal";
+        blade16.length = 13.0;
+        blade16.width = 2.3;
+        blade16.type = "paper cutter blade";
+        blade16.isSharp = true;
+        blade16.weight = 25.0;
+        blade16.brand = "SliceIt";
+        System.out.println("the blade material is " + blade16.material);
+        System.out.println("the blade length is " + blade16.length);
+        System.out.println("the blade width is " + blade16.width);
+        System.out.println("the blade type is " + blade16.type);
+        System.out.println("the blade sharp is " + blade16.isSharp);
+        System.out.println("the blade weight is " + blade16.weight);
+        System.out.println("the blade brand is " + blade16.brand);
+        System.out.println();
+
+        Blade blade17 = new Blade();
+        blade17.material = "plastic";
+        blade17.length = 35.0;
+        blade17.width = 5.5;
+        blade17.type = "helicopter blade";
+        blade17.isSharp = false;
+        blade17.weight = 95.0;
+        blade17.brand = "SkyToy";
+        System.out.println("the blade material is " + blade17.material);
+        System.out.println("the blade length is " + blade17.length);
+        System.out.println("the blade width is " + blade17.width);
+        System.out.println("the blade type is " + blade17.type);
+        System.out.println("the blade sharp is " + blade17.isSharp);
+        System.out.println("the blade weight is " + blade17.weight);
+        System.out.println("the blade brand is " + blade17.brand);
+        System.out.println();
+
+        Blade blade18 = new Blade();
+        blade18.material = "titanium";
+        blade18.length = 26.5;
+        blade18.width = 3.8;
+        blade18.type = "medical blade";
+        blade18.isSharp = true;
+        blade18.weight = 65.0;
+        blade18.brand = "SurgiPlus";
+        System.out.println("the blade material is " + blade18.material);
+        System.out.println("the blade length is " + blade18.length);
+        System.out.println("the blade width is " + blade18.width);
+        System.out.println("the blade type is " + blade18.type);
+        System.out.println("the blade sharp is " + blade18.isSharp);
+        System.out.println("the blade weight is " + blade18.weight);
+        System.out.println("the blade brand is " + blade18.brand);
+        System.out.println();
+
+        Blade blade19 = new Blade();
+        blade19.material = "steel";
+        blade19.length = 50.0;
+        blade19.width = 6.0;
+        blade19.type = "industrial fan blade";
+        blade19.isSharp = false;
+        blade19.weight = 500.0;
+        blade19.brand = "SuperCool";
+        System.out.println("the blade material is " + blade19.material);
+        System.out.println("the blade length is " + blade19.length);
+        System.out.println("the blade width is " + blade19.width);
+        System.out.println("the blade type is " + blade19.type);
+        System.out.println("the blade sharp is " + blade19.isSharp);
+        System.out.println("the blade weight is " + blade19.weight);
+        System.out.println("the blade brand is " + blade19.brand);
+        System.out.println();
+
+        Blade blade20 = new Blade();
+        blade20.material = "aluminum alloy";
+        blade20.length = 29.0;
+        blade20.width = 4.0;
+        blade20.type = "trimmer blade";
+        blade20.isSharp = true;
+        blade20.weight = 55.0;
+        blade20.brand = "Nova";
+        System.out.println("the blade material is " + blade20.material);
+        System.out.println("the blade length is " + blade20.length);
+        System.out.println("the blade width is " + blade20.width);
+        System.out.println("the blade type is " + blade20.type);
+        System.out.println("the blade sharp is " + blade20.isSharp);
+        System.out.println("the blade weight is " + blade20.weight);
+        System.out.println("the blade brand is " + blade20.brand);
+        System.out.println();
+ 
+
+}
+}
