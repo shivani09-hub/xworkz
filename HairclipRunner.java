@@ -1,152 +1,64 @@
-class HairclipRunner{
+class HairclipRunner {
+    public static void main(String args[]) {
 
-public static void main(String args[]){
+        Hairclip clip1 = new Hairclip("Plastic", "Red", 7.5, "Banana Clip", true, 30.0, "StyleCo");
+        clip1.getHairclipInfo();
 
-Hairclip clip1=new Hairclip();
-clip1.material="plastic";
-clip1.color="blue";
-clip1.length=7.5;
-clip1.type="claw";
-clip1.isFlexible=true;
-clip1.price=50;
-clip1.brand="stylo";
-System.out.println("material of the clip is" +clip1.material);
-System.out.println("color of the clip is" +clip1.color);
-System.out.println("length of the clip is" +clip1.length);
-System.out.println("type of the clip is" +clip1.type);
-System.out.println("material of the clip is" +clip1.material);
-System.out.println("whather the material is flexible" +clip1.isFlexible);
-System.out.println("price of the clip is" +clip1.price);
-System.out.println("brand of the clip is" +clip1.brand);
- System.out.println();
+        Hairclip clip2 = new Hairclip("Metal", "Black", 6.0, "Alligator Clip", false, 20.0, "HairMagic");
+        clip2.getHairclipInfo();
 
-        Hairclip clip2 = new Hairclip();
-        clip2.material = "metal";
-        clip2.color = "gold";
-        clip2.length = 6.0;
-        clip2.type = "snap";
-        clip2.isFlexible = false;
-        clip2.price = 80;
-        clip2.brand = "glamUp";
-        System.out.println("material of the clip is " + clip2.material);
-        System.out.println("color of the clip is " + clip2.color);
-        System.out.println("length of the clip is " + clip2.length);
-        System.out.println("type of the clip is " + clip2.type);
-        System.out.println("material of the clip is " + clip2.material);
-        System.out.println("whather the material is flexible " + clip2.isFlexible);
-        System.out.println("price of the clip is " + clip2.price);
-        System.out.println("brand of the clip is " + clip2.brand);
-        System.out.println();
+        Hairclip clip3 = new Hairclip("Plastic", "Blue", 5.5, "Snap Clip", true, 15.0, "CuteHair");
+        clip3.getHairclipInfo();
 
-        Hairclip clip3 = new Hairclip();
-        clip3.material = "plastic";
-        clip3.color = "pink";
-        clip3.length = 5.5;
-        clip3.type = "banana";
-        clip3.isFlexible = true;
-        clip3.price = 40;
-        clip3.brand = "hairHug";
-        System.out.println("material of the clip is " + clip3.material);
-        System.out.println("color of the clip is " + clip3.color);
-        System.out.println("length of the clip is " + clip3.length);
-        System.out.println("type of the clip is " + clip3.type);
-        System.out.println("material of the clip is " + clip3.material);
-        System.out.println("whather the material is flexible " + clip3.isFlexible);
-        System.out.println("price of the clip is " + clip3.price);
-        System.out.println("brand of the clip is " + clip3.brand);
-        System.out.println();
+        Hairclip clip4 = new Hairclip("Wood", "Brown", 8.0, "Barrette", false, 40.0, "EcoClips");
+        clip4.getHairclipInfo();
 
-        Hairclip clip4 = new Hairclip();
-        clip4.material = "wood";
-        clip4.color = "brown";
-        clip4.length = 8.0;
-        clip4.type = "decorative";
-        clip4.isFlexible = false;
-        clip4.price = 120;
-        clip4.brand = "ethnica";
-        System.out.println("material of the clip is " + clip4.material);
-        System.out.println("color of the clip is " + clip4.color);
-        System.out.println("length of the clip is " + clip4.length);
-        System.out.println("type of the clip is " + clip4.type);
-        System.out.println("material of the clip is " + clip4.material);
-        System.out.println("whather the material is flexible " + clip4.isFlexible);
-        System.out.println("price of the clip is " + clip4.price);
-        System.out.println("brand of the clip is " + clip4.brand);
-        System.out.println();
+        Hairclip clip5 = new Hairclip("Plastic", "Pink", 4.5, "Mini Clip", true, 10.0, "Sparkle");
+        clip5.getHairclipInfo();
 
-        Hairclip clip5 = new Hairclip();
-        clip5.material = "acrylic";
-        clip5.color = "green";
-        clip5.length = 6.8;
-        clip5.type = "side clip";
-        clip5.isFlexible = true;
-        clip5.price = 65;
-        clip5.brand = "shineMe";
-        System.out.println("material of the clip is " + clip5.material);
-        System.out.println("color of the clip is " + clip5.color);
-        System.out.println("length of the clip is " + clip5.length);
-        System.out.println("type of the clip is " + clip5.type);
-        System.out.println("material of the clip is " + clip5.material);
-        System.out.println("whather the material is flexible " + clip5.isFlexible);
-        System.out.println("price of the clip is " + clip5.price);
-        System.out.println("brand of the clip is " + clip5.brand);
-        System.out.println();
+        Hairclip clip6 = new Hairclip("Metal", "Silver", 6.5, "Duckbill Clip", false, 25.0, "FixStyle");
+        clip6.getHairclipInfo();
 
-        // You can repeat the pattern for clips 6 to 20
+        Hairclip clip7 = new Hairclip("Plastic", "Green", 5.0, "Teeth Clip", true, 18.0, "NatureLook");
+        clip7.getHairclipInfo();
 
-        Hairclip clip6 = new Hairclip();
-        clip6.material = "metal";
-        clip6.color = "silver";
-        clip6.length = 5.5;
-        clip6.type = "snap";
-        clip6.isFlexible = false;
-        clip6.price = 70;
-        clip6.brand = "urbanStyle";
-        System.out.println("material of the clip is " + clip6.material);
-        System.out.println("color of the clip is " + clip6.color);
-        System.out.println("length of the clip is " + clip6.length);
-        System.out.println("type of the clip is " + clip6.type);
-        System.out.println("material of the clip is " + clip6.material);
-        System.out.println("whather the material is flexible " + clip6.isFlexible);
-        System.out.println("price of the clip is " + clip6.price);
-        System.out.println("brand of the clip is " + clip6.brand);
-        System.out.println();
+        Hairclip clip8 = new Hairclip("Metal", "Gold", 6.0, "French Clip", false, 50.0, "RoyalTouch");
+        clip8.getHairclipInfo();
 
-        Hairclip clip7 = new Hairclip();
-        clip7.material = "resin";
-        clip7.color = "purple";
-        clip7.length = 6.2;
-        clip7.type = "designer";
-        clip7.isFlexible = false;
-        clip7.price = 95;
-        clip7.brand = "prettyClip";
-        System.out.println("material of the clip is " + clip7.material);
-        System.out.println("color of the clip is " + clip7.color);
-        System.out.println("length of the clip is " + clip7.length);
-        System.out.println("type of the clip is " + clip7.type);
-        System.out.println("material of the clip is " + clip7.material);
-        System.out.println("whather the material is flexible " + clip7.isFlexible);
-        System.out.println("price of the clip is " + clip7.price);
-        System.out.println("brand of the clip is " + clip7.brand);
-        System.out.println();
+        Hairclip clip9 = new Hairclip("Plastic", "Yellow", 7.0, "Comb Clip", true, 12.0, "BrightHair");
+        clip9.getHairclipInfo();
 
-        Hairclip clip8 = new Hairclip();
-        clip8.material = "plastic";
-        clip8.color = "white";
-        clip8.length = 5.0;
-        clip8.type = "snap";
-        clip8.isFlexible = true;
-        clip8.price = 30;
-        clip8.brand = "clipQueen";
-        System.out.println("material of the clip is " + clip8.material);
-        System.out.println("color of the clip is " + clip8.color);
-        System.out.println("length of the clip is " + clip8.length);
-        System.out.println("type of the clip is " + clip8.type);
-        System.out.println("material of the clip is " + clip8.material);
-        System.out.println("whather the material is flexible " + clip8.isFlexible);
-        System.out.println("price of the clip is " + clip8.price);
-        System.out.println("brand of the clip is " + clip8.brand);
-        System.out.println();
-}
+        Hairclip clip10 = new Hairclip("Plastic", "Purple", 6.5, "Jaw Clip", false, 22.0, "DailyWear");
+        clip10.getHairclipInfo();
 
+        Hairclip clip11 = new Hairclip("Plastic", "White", 5.5, "Snap Clip", true, 15.0, "SparkleUp");
+        clip11.getHairclipInfo();
+
+        Hairclip clip12 = new Hairclip("Metal", "Black", 6.0, "Alligator Clip", false, 20.0, "GripPro");
+        clip12.getHairclipInfo();
+
+        Hairclip clip13 = new Hairclip("Plastic", "Orange", 7.5, "Banana Clip", true, 30.0, "TrendyLocks");
+        clip13.getHairclipInfo();
+
+        Hairclip clip14 = new Hairclip("Plastic", "Sky Blue", 6.0, "Teeth Clip", true, 18.0, "ColorSplash");
+        clip14.getHairclipInfo();
+
+        Hairclip clip15 = new Hairclip("Metal", "Bronze", 5.0, "Duckbill Clip", false, 25.0, "RusticStyle");
+        clip15.getHairclipInfo();
+
+        Hairclip clip16 = new Hairclip("Plastic", "Maroon", 6.8, "Jaw Clip", true, 21.0, "ClassicTouch");
+        clip16.getHairclipInfo();
+
+        Hairclip clip17 = new Hairclip("Plastic", "Lime", 4.5, "Mini Clip", true, 10.0, "NeonBuzz");
+        clip17.getHairclipInfo();
+
+        Hairclip clip18 = new Hairclip("Metal", "Rose Gold", 5.5, "Barrette", false, 45.0, "RoyalLook");
+        clip18.getHairclipInfo();
+
+        Hairclip clip19 = new Hairclip("Wood", "Natural", 8.5, "Comb Clip", true, 38.0, "EarthTone");
+        clip19.getHairclipInfo();
+
+        Hairclip clip20 = new Hairclip("Plastic", "Navy Blue", 6.3, "Snap Clip", false, 17.0, "SimpleChic");
+        clip20.getHairclipInfo();
+    }
 }
